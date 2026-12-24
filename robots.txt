@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taxipass.ie/sitemap.xml
