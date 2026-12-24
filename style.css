@@ -6,7 +6,7 @@
   --kenar: rgba(255, 255, 255, 0.09);
   --yazi: #eef3fa;
   --ikincil: #a9b6ca;
-  --vurgu: #ff9500;
+  --vurgu: #8ecbff;
 }
 * { box-sizing: border-box; }
 html { background: var(--zemin); }
