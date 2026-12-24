@@ -20,9 +20,12 @@ h1 span{color:var(--vurgu)}
 main{max-width:1040px;margin:0 auto;padding:12px 16px 40px}
 h2.bolum{text-align:center;font-size:28px;margin:48px 0 16px}
 .orta{text-align:center;color:var(--ikincil)}
-.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:flex-start}
 .btn{padding:13px 22px;border-radius:14px;background:linear-gradient(90deg,#ffb52e,#ff7a00);color:#2b1400;font-weight:700;text-decoration:none}
 .btn.ikinci{background:rgba(10,22,40,.7);border:1px solid var(--vurgu);color:var(--yazi)}
+.yakinda{display:inline-flex;flex-direction:column;align-items:center;gap:4px}
+.btn.pasif{opacity:.45;cursor:default}
+.yakinda small{color:var(--sari);font-size:13px;font-weight:600}
 .izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
 .izgara.kucuk{grid-template-columns:repeat(auto-fill,minmax(180px,1fr));margin-top:28px}
 .kart,section,.soru,.sss{background:var(--cam);border:1px solid var(--kenar);border-radius:18px}
