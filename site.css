@@ -243,6 +243,44 @@ svg.isik rect{fill:none;stroke:#eaf5ff;stroke-width:2.5;stroke-linecap:round;str
 .ok.geri{left:-12px}.ok.ileri{right:-12px}
 .ok:disabled{opacity:0;pointer-events:none}
 @media (min-width:1180px){.ok.geri{left:-58px}.ok.ileri{right:-58px}}
+.izgara{grid-auto-rows:1fr}
+.izgara.dortlu{grid-template-columns:repeat(4,1fr);max-width:1040px;margin:14px auto}
+.konu{display:flex;flex-direction:column;margin:0}
+.konu-ust{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.konu .ikon{width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center;color:#8ecbff;background:rgba(142,203,255,.14)}
+.konu .no{font-size:30px;font-weight:800;color:rgba(255,255,255,.2)}
+.konu .sayi{margin:auto 0 0;padding-top:12px;border-top:1px solid var(--kenar)}
+@media (max-width:999px){.izgara.dortlu{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:559px){.izgara.dortlu{grid-template-columns:1fr}}
+.quiz{max-width:760px;margin:0 auto;scroll-margin-top:80px;overflow-x:clip}
+.quiz .soru[hidden]{display:none}
+.ilerleme{color:var(--ikincil);font-weight:700;font-size:14px;margin:18px 2px 0}
+.canli ol{list-style:none;padding:0;counter-reset:sik}
+.canli .soru li{padding:0;margin:8px 0}
+.canli li button{counter-increment:sik;display:flex;gap:12px;align-items:center;width:100%;text-align:left;font:inherit;color:var(--yazi);background:rgba(255,255,255,.04);border:1px solid var(--kenar);border-radius:12px;padding:12px 14px;cursor:pointer}
+.canli li button::before{content:counter(sik,upper-alpha);flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--kenar);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;color:var(--vurgu)}
+.canli li.secili button{border-color:var(--vurgu);background:rgba(142,203,255,.16)}
+.canli .bitti li button{cursor:default}
+.canli .bitti li[data-d="1"] button{border-color:#4ade80;background:rgba(74,222,128,.16)}
+.canli .bitti li.secili[data-d="0"] button{border-color:#f87171;background:rgba(248,113,113,.16)}
+.canli .bitti summary,.canli .yanit{display:none}
+.sonuc{font-weight:800;margin:6px 0}.sonuc:empty{display:none}.sonuc.iyi{color:#4ade80}.sonuc.kotu{color:#fca5a5}
+.sonraki{display:block;margin:16px auto 0;background:#fff;color:#0a1628;border:0;border-radius:999px;padding:13px 30px;font:inherit;font-weight:800;cursor:pointer}
+.sonraki[hidden]{display:none}
+.quiz .soru.kay{animation:kay .32s ease-out}
+@keyframes kay{from{opacity:0;transform:translateX(48px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.quiz .soru.kay{animation:none}}
+.soru.kilit{display:grid;padding:0;overflow:hidden}
+.kilit>*{grid-area:1/1}
+.bulanik{padding:20px;filter:blur(6px);user-select:none;pointer-events:none}
+.bbaslik{display:flex;gap:14px;align-items:center;margin-bottom:10px}.bbaslik span{min-width:18px;font-weight:800;font-size:19px;color:var(--vurgu)}.bbaslik i{display:block;height:18px;border-radius:9px;background:rgba(255,255,255,.55)}
+.bsik{display:flex;gap:14px;align-items:center;margin:12px 0;padding:16px 14px;border:1px solid rgba(255,255,255,.3);border-radius:12px;background:rgba(255,255,255,.08)}
+.bsik b{flex:none;width:28px;height:28px;border-radius:50%;background:rgba(142,203,255,.6)}.bsik i{display:block;height:14px;border-radius:7px;background:rgba(255,255,255,.45)}
+.ortu{position:relative;display:flex;align-items:center;justify-content:center;padding:74px 14px 30px}
+.ortu-kutu{width:100%;max-width:430px;text-align:center;padding:22px 14px;border-radius:18px;border:1px solid rgba(142,203,255,.35);background:rgba(9,19,36,.9);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.ortu-kutu p{margin:4px 0;color:var(--ikincil)}
+.ortu-kutu p.ortu-baslik{font-size:21px;font-weight:800;color:#fff}
+.bastan{margin-top:10px;background:none;border:0;color:var(--vurgu);font:inherit;font-weight:700;cursor:pointer}
 .sorular{display:flex;flex-direction:column;gap:20px;max-width:920px;margin:0 auto}
 .sorular .sss{max-width:none;margin:0;padding:22px 28px}
 .sorular summary{font-size:18px}
