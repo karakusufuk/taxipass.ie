@@ -210,6 +210,14 @@ section h2{margin:0 0 8px;font-size:20px}
 .bant h2.bolum{margin:0 0 30px}
 .bant.galeri-bant{background:linear-gradient(180deg,#0a1628 0,#132441 130px,#132441 calc(100% - 130px),#101d37 100%)}
 .galeri-bant .ok{background:#fff;color:#0a1628}
+.bant.tez-bant{background:#081120}
+.bant.tez-bant .orta{margin:-18px auto 30px;max-width:720px}
+.tez{display:flex;flex-direction:column;gap:14px;max-width:920px;margin:0 auto}
+.tez .satir{display:grid;grid-template-columns:minmax(230px,34%) 1fr;gap:24px;align-items:center;padding:22px 28px;border-radius:18px;background:linear-gradient(90deg,rgba(142,203,255,.13),rgba(255,255,255,.035));border:1px solid rgba(142,203,255,.2)}
+.tez h3{margin:0;font-size:20px;line-height:1.3;color:#fff;text-wrap:balance}
+.tez p{margin:0;color:#c8d6ee}
+@media (max-width:640px){.tez .satir{grid-template-columns:1fr;gap:6px;padding:18px}}
+.fiyat p.kiyas{font-size:19px;font-weight:700;color:#8ecbff;margin:0 0 8px;text-wrap:balance}
 .bant.dene-bant{--cam:rgba(255,255,255,.07);--kenar:rgba(142,203,255,.28);background:linear-gradient(180deg,#0f2650,#0c1c3a)}
 .bant.dene-bant .orta{margin:-18px 0 24px}
 .bant.dene-bant .kart{box-shadow:0 12px 30px rgba(0,0,0,.28)}
