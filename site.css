@@ -254,19 +254,22 @@ svg.isik rect{fill:none;stroke:#eaf5ff;stroke-width:2.5;stroke-linecap:round;str
 @media (max-width:559px){.izgara.dortlu{grid-template-columns:1fr}}
 .quiz{max-width:760px;margin:0 auto;scroll-margin-top:80px;overflow-x:clip}
 .quiz .soru[hidden]{display:none}
+.quiz .ilerleme,.quiz .sonraki{display:none}.js .quiz .ilerleme,.js .quiz .sonraki{display:block}
+.quiz li button{all:unset}
+.js .quiz:not(.canli) .soru~.soru{display:none}
 .ilerleme{color:var(--ikincil);font-weight:700;font-size:14px;margin:18px 2px 0}
-.canli ol{list-style:none;padding:0;counter-reset:sik}
-.canli .soru li{padding:0;margin:8px 0}
-.canli li button{counter-increment:sik;display:flex;gap:12px;align-items:center;width:100%;text-align:left;font:inherit;color:var(--yazi);background:rgba(255,255,255,.04);border:1px solid var(--kenar);border-radius:12px;padding:12px 14px;cursor:pointer}
-.canli li button::before{content:counter(sik,upper-alpha);flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--kenar);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;color:var(--vurgu)}
-.canli li.secili button{border-color:var(--vurgu);background:rgba(142,203,255,.16)}
-.canli .bitti li button{cursor:default}
-.canli .bitti li[data-d="1"] button{border-color:#4ade80;background:rgba(74,222,128,.16)}
-.canli .bitti li.secili[data-d="0"] button{border-color:#f87171;background:rgba(248,113,113,.16)}
-.canli .bitti summary,.canli .yanit{display:none}
+.js .quiz ol{list-style:none;padding:0;counter-reset:sik}
+.js .quiz .soru li{padding:0;margin:8px 0}
+.js .quiz li button{counter-increment:sik;box-sizing:border-box;display:flex;gap:12px;align-items:center;width:100%;text-align:left;font:inherit;color:var(--yazi);background:rgba(255,255,255,.04);border:1px solid var(--kenar);border-radius:12px;padding:12px 14px;cursor:pointer}
+.js .quiz li button::before{content:counter(sik,upper-alpha);flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--kenar);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;color:var(--vurgu)}
+.js .quiz li.secili button{border-color:var(--vurgu);background:rgba(142,203,255,.16)}
+.js .quiz .bitti li button{cursor:default}
+.js .quiz .bitti li[data-d="1"] button{border-color:#4ade80;background:rgba(74,222,128,.16)}
+.js .quiz .bitti li.secili[data-d="0"] button{border-color:#f87171;background:rgba(248,113,113,.16)}
+.js .quiz .bitti summary,.js .quiz .yanit{display:none}
 .sonuc{font-weight:800;margin:6px 0}.sonuc:empty{display:none}.sonuc.iyi{color:#4ade80}.sonuc.kotu{color:#fca5a5}
-.sonraki{display:block;margin:16px auto 0;background:#fff;color:#0a1628;border:0;border-radius:999px;padding:13px 30px;font:inherit;font-weight:800;cursor:pointer}
-.sonraki[hidden]{display:none}
+.sonraki{margin:16px auto 0;background:#fff;color:#0a1628;border:0;border-radius:999px;padding:13px 30px;font:inherit;font-weight:800;cursor:pointer}
+.js .quiz .sonraki[hidden]{display:none}
 .quiz .soru.kay{animation:kay .32s ease-out}
 @keyframes kay{from{opacity:0;transform:translateX(48px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.quiz .soru.kay{animation:none}}
@@ -294,8 +297,8 @@ svg.isik rect{fill:none;stroke:#eaf5ff;stroke-width:2.5;stroke-linecap:round;str
 .ikili div{flex:1 1 280px;max-width:420px;color:var(--ikincil)}
 .ikili h2{color:var(--yazi)}
 .soru{padding:18px 20px;margin:14px auto;max-width:760px}
-.soru h3{margin:0 0 10px;font-size:17px}
-.soru h3 span{display:inline-block;min-width:30px;color:var(--vurgu)}
+.soru h2{margin:0 0 10px;font-size:17px;line-height:1.4}
+.soru h2 span{display:inline-block;min-width:30px;color:var(--vurgu)}
 .soru ol{margin:0 0 10px;padding-left:28px}
 .soru li{padding:3px 0}
 .soru:has(details[open]) li[data-d="1"]{color:#4ade80;font-weight:700}
