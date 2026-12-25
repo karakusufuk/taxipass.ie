@@ -228,6 +228,7 @@ svg.isik rect{fill:none;stroke:#eaf5ff;stroke-width:2.5;stroke-linecap:round;str
 .serit figure{flex:0 0 calc((100% - 66px)/4);margin:0;scroll-snap-align:start;text-align:center}
 .tel{padding:6px;border-radius:34px;background:#0b0f18;box-shadow:0 14px 28px rgba(10,22,40,.26)}
 .tel img{display:block;width:100%;height:auto;border-radius:28px}
+.tel{position:relative}.tel::after{content:"";position:absolute;left:50%;top:calc(6px + 1.45%);width:30%;height:4.15%;transform:translateX(-50%);border-radius:999px;background:#000}
 .serit figcaption{margin-top:14px;font-size:14px;font-weight:700;color:var(--yazi)}
 .ok{position:absolute;top:calc(50% - 46px);z-index:2;width:46px;height:46px;border:0;border-radius:50%;background:#0a1628;color:#fff;font-size:28px;line-height:1;cursor:pointer;box-shadow:0 10px 26px rgba(10,22,40,.35);transition:opacity .25s}
 .ok.geri{left:-12px}.ok.ileri{right:-12px}
