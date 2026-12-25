@@ -208,10 +208,11 @@ section h2{margin:0 0 8px;font-size:20px}
 .bant{padding:68px 0}
 .bant>.ic{max-width:1040px;margin:0 auto;padding:0 16px}
 .bant h2.bolum{margin:0 0 30px}
-.bant.turuncu{--yazi:#0a1628;--ikincil:#43506a;--kenar:rgba(10,22,40,.14);--vurgu:#0f56c4;color:var(--yazi);background:linear-gradient(180deg,#ffe8d0,#ffd3a6)}
-.bant.beyaz{--yazi:#0a1628;--ikincil:#4a5874;--cam:#f4f7fd;--kenar:#dbe4f3;--vurgu:#1a5fd0;color:var(--yazi);background:#fff}
-.bant.beyaz .orta{margin:-18px 0 24px}
-.bant.beyaz .kart{box-shadow:0 10px 30px rgba(10,22,40,.08)}
+.bant.galeri-bant{background:linear-gradient(180deg,#0a1628 0,#132441 130px,#132441 calc(100% - 130px),#101d37 100%)}
+.galeri-bant .ok{background:#fff;color:#0a1628}
+.bant.dene-bant{--cam:rgba(255,255,255,.07);--kenar:rgba(142,203,255,.28);background:linear-gradient(180deg,#0f2650,#0c1c3a)}
+.bant.dene-bant .orta{margin:-18px 0 24px}
+.bant.dene-bant .kart{box-shadow:0 12px 30px rgba(0,0,0,.28)}
 .bant.fiyat-bant{background:radial-gradient(70% 100% at 50% 50%,#16335f 0%,#0a1628 55%,#050b17 100%)}
 .bant .izgara.dene{grid-template-columns:repeat(4,1fr)}
 .dene>.kart:nth-child(5){grid-column:1/-1;text-align:center}
@@ -226,7 +227,7 @@ svg.isik rect{fill:none;stroke:#eaf5ff;stroke-width:2.5;stroke-linecap:round;str
 .serit{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 0 26px}
 .serit::-webkit-scrollbar{display:none}
 .serit figure{flex:0 0 calc((100% - 66px)/4);margin:0;scroll-snap-align:start;text-align:center}
-.tel{padding:6px;border-radius:34px;background:#0b0f18;box-shadow:0 14px 28px rgba(10,22,40,.26)}
+.tel{padding:6px;border-radius:34px;background:#0b0f18;box-shadow:0 0 0 1px rgba(255,255,255,.16),0 16px 30px rgba(0,0,0,.4)}
 .tel img{display:block;width:100%;height:auto;border-radius:28px}
 .tel{position:relative}.tel::after{content:"";position:absolute;left:50%;top:calc(6px + 1.45%);width:30%;height:4.15%;transform:translateX(-50%);border-radius:999px;background:#000}
 .serit figcaption{margin-top:14px;font-size:14px;font-weight:700;color:var(--yazi)}
@@ -234,14 +235,15 @@ svg.isik rect{fill:none;stroke:#eaf5ff;stroke-width:2.5;stroke-linecap:round;str
 .ok.geri{left:-12px}.ok.ileri{right:-12px}
 .ok:disabled{opacity:0;pointer-events:none}
 @media (min-width:1180px){.ok.geri{left:-58px}.ok.ileri{right:-58px}}
-.sorular{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
-.sorular .sss{max-width:none;margin:0}
+.sorular{display:flex;flex-direction:column;gap:20px;max-width:920px;margin:0 auto}
+.sorular .sss{max-width:none;margin:0;padding:22px 28px}
+.sorular summary{font-size:18px}
 .bant .tarih{max-width:none}
 @media (max-width:1040px){.serit figure{flex-basis:calc((100% - 44px)/3)}.bant .izgara.dene{grid-template-columns:repeat(2,1fr)}}
 .bant:first-child{padding-top:100px}
 @media (max-width:899px){.bant{padding:46px 0}.bant:first-child{padding-top:80px}}
-@media (max-width:760px){.serit figure{flex-basis:calc((100% - 16px)/2)}.serit{gap:16px}.sorular{grid-template-columns:1fr}.ok.geri{left:-6px}.ok.ileri{right:-6px}}
-@media (max-width:560px){.serit figure{flex-basis:70%}.serit{scroll-snap-type:x mandatory}.serit figure{scroll-snap-align:center}.bant .izgara.dene{grid-template-columns:1fr}}
+@media (max-width:760px){.serit figure{flex-basis:calc((100% - 16px)/2)}.serit{gap:16px}.ok.geri{left:-6px}.ok.ileri{right:-6px}}
+@media (max-width:560px){.serit figure{flex-basis:70%}.serit{scroll-snap-type:x mandatory}.serit figure{scroll-snap-align:center}.bant .izgara.dene{grid-template-columns:1fr}.sorular{gap:14px}.sorular .sss{padding:18px}}
 .ikili{display:flex;flex-wrap:wrap;gap:24px;justify-content:center;align-items:center}
 .ikili div{flex:1 1 280px;max-width:420px;color:var(--ikincil)}
 .ikili h2{color:var(--yazi)}
@@ -278,4 +280,4 @@ summary{cursor:pointer;color:var(--vurgu);font-weight:600}
 .konular a{text-decoration:none}
 .alt-menu{display:flex;flex-wrap:wrap;gap:6px 18px}
 .alt-menu a{text-decoration:none;font-size:14px}
-footer{max-width:1040px;margin:0 auto;padding:24px 16px 48px;color:var(--ikincil);font-size:13px;border-top:1px solid var(--kenar)}
+footer{max-width:1040px;margin:0 auto;padding:24px 16px 20px;color:var(--ikincil);font-size:13px;border-top:1px solid var(--kenar)}
