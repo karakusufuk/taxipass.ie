@@ -50,3 +50,6 @@ p.baglayici { color: var(--ikincil); font-size: 14px; margin-top: 28px; }
 /* Sağdan sola (ar, ur) */
 [dir="rtl"] th, [dir="rtl"] td { text-align: right; }
 [dir="rtl"] section ul, [dir="rtl"] section ol { padding-left: 0; padding-right: 20px; }
+
+/* uzun resmî adresler dar ekranda sayfayı taşırmasın */
+a{overflow-wrap:anywhere}
