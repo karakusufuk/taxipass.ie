@@ -195,9 +195,10 @@ a.kart:hover{border-color:var(--vurgu)}
 .kart h3{margin:0 0 6px;font-size:18px}
 .izgara.ozellikler{gap:20px;margin-top:8px}
 .kart.ozellik{text-align:center;padding:30px 26px 28px}
-.kart.ozellik img{margin:0 auto 26px}
+.kart.ozellik img{height:170px;margin:0 auto 26px}
 .kart.ozellik h3{margin:0 0 12px;font-weight:800}
-.kart.ozellik p{margin:0;line-height:1.75}
+.kart.ozellik p{margin:0 auto;line-height:1.75;max-width:250px;text-wrap:balance}
+.kart.ozellik h3{white-space:nowrap}
 .kart p,section p,section li,.sss p{color:var(--ikincil);margin:6px 0}
 .sayi{color:var(--vurgu)!important;font-size:13px}
 section{padding:20px 22px;margin:14px auto;max-width:760px;position:relative}
